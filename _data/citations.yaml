@@ -1,5 +1,17 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
+- id: doi:10.64898/2026.12.01.770688
+  title: MetaClock unifies epigenetic aging clocks for improved prediction of chronological
+    and biological age
+  authors:
+  - Yinuo Cheng
+  - Eric D. Sun
+  publisher: openRxiv
+  date: '2026-12-02'
+  link: https://doi.org/hcv97f
+  orcid: 0000-0001-8805-9864
+  plugin: orcid.py
+  file: orcid.yaml
 - id: doi:10.1126/science.aen0901
   title: New tools for an old problem
   authors:
